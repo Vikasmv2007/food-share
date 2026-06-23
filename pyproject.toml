@@ -1,0 +1,17 @@
+[project]
+name = "food-share"
+version = "0.1.0"
+description = "A secure multi-agent food redistribution platform"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk[gcp]>=2.0.0,<3.0.0",
+    "mcp>=1.0.0,<2.0.0",
+    "fastapi>=0.110,<1.0",
+    "uvicorn>=0.29,<1.0",
+    "python-dotenv>=1.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

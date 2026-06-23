@@ -1,0 +1,4 @@
+# agents-cli-manifest.yaml
+agent_directory: "food_share"
+deployment_target: "agent_runtime"
+session_type: "in_memory"
